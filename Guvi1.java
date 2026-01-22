@@ -18,10 +18,11 @@ public class Guvi1 extends OddOrEven{
         {
 
         
-            return true;5
+            return true;
         }
         else 
         {
+
             return false;
             
         }
@@ -54,7 +55,7 @@ public class Guvi1 extends OddOrEven{
 in.close();
 
 
-if(Guvi1.oddeven(10))
+if(beautiful(arr))
 {
     System.out.println("the giver Array is beautiful");
 }
